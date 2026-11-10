@@ -1,0 +1,10 @@
+{
+  "name": "attractive-vision-772541.framer.app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static HTML clone of https://attractive-vision-772541.framer.app/",
+  "scripts": {
+    "preview": "npx serve .",
+    "start": "npx serve ."
+  }
+}

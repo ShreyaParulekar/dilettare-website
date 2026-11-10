@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.pyc
+
+# Local working files
+_extract_hero*.py
+_imgcheck.py
+_hero_snip.txt
+_main_start.txt
+_wave_preview.png
+/assets/data/

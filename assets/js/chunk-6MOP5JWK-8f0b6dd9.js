@@ -1,0 +1,2 @@
+import{b as r}from"/assets/js/chunk-C6VV5L7C-79bd6a77.js";import{c as e}from"/assets/js/chunk-4JY5UMT2-eb896d4a.js";function n(a){let t=r();switch(a){case"default":return{variant:"default"};case"darker":return{variant:"darker",darkOnDark:t};default:e(a,"Invalid modal variant")}}function s(a){switch(a){case"default":return{variant:"default"};case"darker":return{variant:"darker",darkOnDark:!0};default:e(a,"Invalid modal variant")}}export{n as a,s as b};
+//# sourceMappingURL=/assets/js/chunk-6MOP5JWK-8f0b6dd9.js.map
