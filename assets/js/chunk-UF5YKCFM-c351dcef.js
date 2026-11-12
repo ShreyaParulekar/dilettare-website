@@ -1,2 +1,0 @@
-import{f as t}from"/assets/js/chunk-C7MDP62F-b47cf5d6.js";import{a as e}from"/assets/js/chunk-BWOBSYK2-5678f01a.js";import{a as f}from"/assets/js/chunk-SWYZG2NI-441714db.js";import{e as o}from"/assets/js/chunk-WLHSDIGQ-997a23cc.js";var r=o(f(),1);function c(n,s,m=[]){r.default.useEffect(()=>{e()?.isRemountingUI()||t(n,s)},m)}export{c as a};
-//# sourceMappingURL=/assets/js/chunk-UF5YKCFM-c351dcef.js.map

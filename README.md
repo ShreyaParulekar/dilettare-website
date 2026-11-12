@@ -5,6 +5,7 @@ This is a standalone static HTML, CSS, and JS export cloned from **https://attra
 ## 📁 Exported Pages
 - [index.html](./index.html) (Source route: `/index`)
 - [menu.html](./menu.html) (Source route: `/menu`)
+- [about.html](./about.html) (Source route: `/about`)
 - [contact.html](./contact.html) (Source route: `/contact`)
 - [order.html](./order.html) (Source route: `/order`)
 - [menu/classic-tiramisu.html](./menu/classic-tiramisu.html) (Source route: `/menu/classic-tiramisu`)

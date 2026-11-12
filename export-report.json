@@ -1,131 +1,48 @@
 {
   "version": 1,
   "sourceUrl": "https://attractive-vision-772541.framer.app/",
-  "generatedAt": "2026-11-10T07:12:02.139Z",
+  "generatedAt": "2026-11-12T20:18:24.108Z",
   "summary": {
-    "pages": 19,
-    "mappedAssets": 362,
-    "totalBytes": 24264986,
+    "pages": 20,
+    "mappedAssets": 397,
+    "totalBytes": 24141369,
     "missingPages": 0,
     "missingAssets": 0,
-    "brokenLocalReferences": 19,
-    "externalResources": 65
+    "brokenLocalReferences": 0,
+    "externalResources": 77
   },
   "missingPageFiles": [],
   "missingAssetFiles": [],
-  "brokenLocalReferences": [
-    {
-      "page": "contact.html",
-      "attribute": "href",
-      "reference": "./about.html"
-    },
-    {
-      "page": "index.html",
-      "attribute": "href",
-      "reference": "./about.html"
-    },
-    {
-      "page": "menu.html",
-      "attribute": "href",
-      "reference": "./about.html"
-    },
-    {
-      "page": "menu/brownie-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/chocolate-almond-crunch-fudge-tiramisu-2.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/chocolate-sea-salt-twist.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/classic-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/filter-kaapi-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/mango-creme-brulee.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/mango-pineapple-bliss.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/mango-sticky-rice-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/matcha-mango-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/rasmalai-mango-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/raspberry-chocolate.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/salted-caramel-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/tipsy-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/tropical-mango-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "menu/tropical-passion-mango-tiramisu.html",
-      "attribute": "href",
-      "reference": "../about.html"
-    },
-    {
-      "page": "order.html",
-      "attribute": "href",
-      "reference": "./about.html"
-    }
-  ],
+  "brokenLocalReferences": [],
   "referencesTruncated": false,
   "externalResourceReferences": [
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294551448",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294559097&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294573146&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294580685&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294589359&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294597289&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294608466&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294613290&forceShow=true",
-    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%2C%22onPageRichTextBlockSelection%22%3Atrue%7D&loadStart=1794294620817&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514481499",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514496194",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514514393&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514522544&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514532228&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514541614&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514551686&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514560212&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514568799&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514576955&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514585016&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514592832&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514601597&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514610054&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514618471&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514626510&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514634335&forceShow=true",
+    "https://framer.com/edit?framerSiteId=c5026292ce7603746d34117b48516901383e174bbdfa8d58d1c1ed4500c1327b&source=attractive-vision-772541.framer.app&features=%7B%22editorBarDisableFrameAncestorsSecurity%22%3Afalse%7D&loadStart=1794514642185&forceShow=true",
+    "https://framerusercontent.com./assets/SKBO4VX9Rp3Ude9GwERCWI0O7U.mp4",
+    "https://framerusercontent.com./assets/ww2BCRr99oeZogwds2pr2AcymRc.mp4",
     "https://framerusercontent.com/images/03dSJxxfwdpIx0BgeY9crZOZa0.png?scale-down-to=1024&width=1536&height=1024",
     "https://framerusercontent.com/images/03dSJxxfwdpIx0BgeY9crZOZa0.png?width=1536&height=1024",
     "https://framerusercontent.com/images/1fbSHD8nlksrkmZdTNBlICeIxoQ.png?scale-down-to=1024&width=1536&height=1024",
-    "https://framerusercontent.com/images/1fbSHD8nlksrkmZdTNBlICeIxoQ.png?scale-down-to=512&width=1536&height=1024",
     "https://framerusercontent.com/images/1fbSHD8nlksrkmZdTNBlICeIxoQ.png?width=1536&height=1024",
+    "https://framerusercontent.com/images/341hY1d2mEXGm7yVU2wz2OkEeY8.png?scale-down-to=1024&width=2774&height=1450",
+    "https://framerusercontent.com/images/341hY1d2mEXGm7yVU2wz2OkEeY8.png?scale-down-to=512&width=2774&height=1450",
+    "https://framerusercontent.com/images/341hY1d2mEXGm7yVU2wz2OkEeY8.png?width=2774&height=1450",
     "https://framerusercontent.com/images/3V4DTbtQb2eVnavdm05C6iVOCU.jpeg?width=1080&height=1439",
     "https://framerusercontent.com/images/5WohdFFLQwiYXCwmQm7niWqOY6E.png?scale-down-to=512&width=666&height=375",
     "https://framerusercontent.com/images/7K5WY1HKdfZwsiCHPEbETeYO4.png?scale-down-to=1024&width=2880&height=1794",
@@ -134,40 +51,38 @@
     "https://framerusercontent.com/images/9e7T1WE9odzdEEmaNLrrJYBj5U.png?scale-down-to=1024&width=1536&height=1024",
     "https://framerusercontent.com/images/9e7T1WE9odzdEEmaNLrrJYBj5U.png?scale-down-to=512&width=1536&height=1024",
     "https://framerusercontent.com/images/9e7T1WE9odzdEEmaNLrrJYBj5U.png?width=1536&height=1024",
-    "https://framerusercontent.com/images/BHl5Fs99RPMBdEvMjvMMttupGQ.png?width=408&height=612",
-    "https://framerusercontent.com/images/BcOWS0WOFDljzxdrTqGtVBAzl0.png?width=765&height=908",
+    "https://framerusercontent.com/images/DgXJR10FiJAFx1v2jW2jT7jjTw.jpeg?width=1080&height=1439",
     "https://framerusercontent.com/images/E06ABYMRbdw469biPPD7w5yTxEQ.png?scale-down-to=512&width=1263&height=498",
     "https://framerusercontent.com/images/E06ABYMRbdw469biPPD7w5yTxEQ.png?width=1263&height=498",
+    "https://framerusercontent.com/images/FlNgnaYdKkPIS4ICSSY2wNz6XIc.png?width=697&height=697",
     "https://framerusercontent.com/images/GaBUnuDxXAPqWCMz3cC5tgiaEKQ.jpg?width=780&height=1040",
     "https://framerusercontent.com/images/IbSuF91Gnm4kDbx1H67bwfLRnQ.jpg?scale-down-to=512&width=736&height=736",
     "https://framerusercontent.com/images/KcT6CHQRbsp7MeU4OaS1tIj1UI0.png?width=577&height=433",
     "https://framerusercontent.com/images/LNJe6uK4wdFE1v4FitUtOg1H2M.jpg?width=899&height=1599",
     "https://framerusercontent.com/images/LQxhmIDbYg8RHZ3a46gag5sZo.jpeg?width=1080&height=1440",
+    "https://framerusercontent.com/images/MJmCINnYEGDqAZaqQDbSYsNETk.jpeg?width=1080&height=1440",
     "https://framerusercontent.com/images/MpxLVESS6fqnBoiVY8UOwWvW4CQ.png?width=577&height=433",
     "https://framerusercontent.com/images/NLZooITccAhNGUmqG42LUbxMaaA.jpg?scale-down-to=1024&width=1280&height=960",
     "https://framerusercontent.com/images/Ne35AW3GigbbX9r0zYeVHiIXMQ.png?width=878&height=1313",
     "https://framerusercontent.com/images/Nx9BVeE04nN2KF28pKJxAxGNAI.jpg?width=1080&height=993",
     "https://framerusercontent.com/images/OHjBOVNrtREjx3ZftvQL4pDfmo.png?width=433&height=577",
-    "https://framerusercontent.com/images/OWFu6ZSjzKdS8XBhBKJN56Vzw5o.jpg?scale-down-to=512&width=736&height=736",
     "https://framerusercontent.com/images/OuBvGQk0PPStw8L6b8VdiRS7tyg.jpg?scale-down-to=1024&width=676&height=1200",
-    "https://framerusercontent.com/images/OuBvGQk0PPStw8L6b8VdiRS7tyg.jpg?width=676&height=1200",
+    "https://framerusercontent.com/images/QFuYwcTtjh0EmCuSkndHQclrnWM.jpeg?width=1080&height=1439",
+    "https://framerusercontent.com/images/Qib22M3E7YRk8HWuCKByhONMKY.jpeg?width=1080&height=1439",
     "https://framerusercontent.com/images/ScvTOpSruJDL84M3ylRiSVIWR9Q.svg?width=52&height=52",
     "https://framerusercontent.com/images/TCt7if72fVYOkYbDHlKBdihZOq0.png",
     "https://framerusercontent.com/images/U9eXOl3LNm2e6HGQ8jzhLdIn8BM.png?width=736&height=736",
     "https://framerusercontent.com/images/UB5jzcjDtDpCcGmwpaZrFzIGxI.jpg?scale-down-to=1024&width=736&height=1104",
-    "https://framerusercontent.com/images/UB5jzcjDtDpCcGmwpaZrFzIGxI.jpg?width=736&height=1104",
-    "https://framerusercontent.com/images/YIK02NvX15gUZThQMq2q9fty4.jpg?scale-down-to=1024&width=988&height=1280",
-    "https://framerusercontent.com/images/ZBBFtwgqvHmtVxuaXAXy6Qa2B8.png?scale-down-to=1024&width=1106&height=778",
+    "https://framerusercontent.com/images/XkZQ5nVriQoxas5MyOYlCfcGDDg.png?scale-down-to=1024&width=4096&height=3075",
+    "https://framerusercontent.com/images/XkZQ5nVriQoxas5MyOYlCfcGDDg.png?scale-down-to=2048&width=4096&height=3075",
+    "https://framerusercontent.com/images/XkZQ5nVriQoxas5MyOYlCfcGDDg.png?width=4096&height=3075",
     "https://framerusercontent.com/images/ZBBFtwgqvHmtVxuaXAXy6Qa2B8.png?scale-down-to=512&width=1106&height=778",
     "https://framerusercontent.com/images/ZBBFtwgqvHmtVxuaXAXy6Qa2B8.png?width=1106&height=778",
-    "https://framerusercontent.com/images/adDtyUxCU8ItlNeHvQrpvuJRBy4.png?scale-down-to=1024&width=1086&height=1448",
     "https://framerusercontent.com/images/adDtyUxCU8ItlNeHvQrpvuJRBy4.png?width=1086&height=1448",
     "https://framerusercontent.com/images/eMEJwp7hL4nr5wdrRLekQiCjUY.jpeg?scale-down-to=1024&width=1181&height=1181",
     "https://framerusercontent.com/images/eMEJwp7hL4nr5wdrRLekQiCjUY.jpeg?width=1181&height=1181",
-    "https://framerusercontent.com/images/fFEB9LW2M3TDzjDMNhSzKN3An0k.png?width=500&height=500",
-    "https://framerusercontent.com/images/lFqJJyvGIAW654ApLNxW1et1xcI.jpg?scale-down-to=1024&width=2268&height=3478",
+    "https://framerusercontent.com/images/fb2wDMDwaBoSnQGzucbAbO6O58I.jpeg?width=1080&height=1440",
     "https://framerusercontent.com/images/lFqJJyvGIAW654ApLNxW1et1xcI.jpg?scale-down-to=2048&width=2268&height=3478",
-    "https://framerusercontent.com/images/m0Pjubk9rRSmliQEeC6SNSOEqlM.png?width=500&height=500",
     "https://framerusercontent.com/images/nqZNdoZU6Qa3XJzsF0upDlPSBA.jpeg?scale-down-to=1024&width=1080&height=810",
     "https://framerusercontent.com/images/nqZNdoZU6Qa3XJzsF0upDlPSBA.jpeg?width=1080&height=810",
     "https://framerusercontent.com/images/nz3zJ2PxCeSztbsExPe0ePlqmXk.png?scale-down-to=1024&width=2774&height=1632",
@@ -176,7 +91,8 @@
     "https://framerusercontent.com/images/qK51RpXR26KNg0mEN0zibTX6eg0.svg?width=52&height=52",
     "https://framerusercontent.com/images/t3Qza0Bn2IUi5NuDYRrIlt87OU.jpg?width=715&height=1280",
     "https://framerusercontent.com/images/uRTlEmNPyJcvNKR6S75Wj6pYTok.jpeg?width=1080&height=1433",
-    "https://framerusercontent.com/sites/23PGsZBrCCoWyShXpGEaQl/_ersmLebFfi5eCinqfbq3XFmw2AjDerGOk93-54JZto.DZwdih4w.mjs"
+    "https://framerusercontent.com/images/uSiWs50J8vnjv6N1YCgX9P1tzpY.jpeg?width=900&height=1600",
+    "https://framerusercontent.com/images/zlWMv9JEKaXHacnjaQiaAx2R4.jpeg?width=1080&height=1440"
   ],
   "externalReferencesTruncated": false
 }
