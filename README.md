@@ -1,46 +1,87 @@
-# Static Website Clone
+# Dilettare
 
-This is a standalone static HTML, CSS, and JS export cloned from **https://attractive-vision-772541.framer.app/** using [Uncage](https://github.com/Nightteye/uncage).
+**An editorial-inspired website concept for a tiramisu dessert brand.**
 
-## 📁 Exported Pages
-- [index.html](./index.html) (Source route: `/index`)
-- [menu.html](./menu.html) (Source route: `/menu`)
-- [about.html](./about.html) (Source route: `/about`)
-- [contact.html](./contact.html) (Source route: `/contact`)
-- [order.html](./order.html) (Source route: `/order`)
-- [menu/classic-tiramisu.html](./menu/classic-tiramisu.html) (Source route: `/menu/classic-tiramisu`)
-- [menu/filter-kaapi-tiramisu.html](./menu/filter-kaapi-tiramisu.html) (Source route: `/menu/filter-kaapi-tiramisu`)
-- [menu/tropical-mango-tiramisu.html](./menu/tropical-mango-tiramisu.html) (Source route: `/menu/tropical-mango-tiramisu`)
-- [menu/brownie-tiramisu.html](./menu/brownie-tiramisu.html) (Source route: `/menu/brownie-tiramisu`)
-- [menu/chocolate-almond-crunch-fudge-tiramisu-2.html](./menu/chocolate-almond-crunch-fudge-tiramisu-2.html) (Source route: `/menu/chocolate-almond-crunch-fudge-tiramisu-2`)
-- [menu/mango-creme-brulee.html](./menu/mango-creme-brulee.html) (Source route: `/menu/mango-creme-brulee`)
-- [menu/mango-pineapple-bliss.html](./menu/mango-pineapple-bliss.html) (Source route: `/menu/mango-pineapple-bliss`)
-- [menu/mango-sticky-rice-tiramisu.html](./menu/mango-sticky-rice-tiramisu.html) (Source route: `/menu/mango-sticky-rice-tiramisu`)
-- [menu/matcha-mango-tiramisu.html](./menu/matcha-mango-tiramisu.html) (Source route: `/menu/matcha-mango-tiramisu`)
-- [menu/rasmalai-mango-tiramisu.html](./menu/rasmalai-mango-tiramisu.html) (Source route: `/menu/rasmalai-mango-tiramisu`)
-- [menu/salted-caramel-tiramisu.html](./menu/salted-caramel-tiramisu.html) (Source route: `/menu/salted-caramel-tiramisu`)
-- [menu/tropical-passion-mango-tiramisu.html](./menu/tropical-passion-mango-tiramisu.html) (Source route: `/menu/tropical-passion-mango-tiramisu`)
-- [menu/chocolate-sea-salt-twist.html](./menu/chocolate-sea-salt-twist.html) (Source route: `/menu/chocolate-sea-salt-twist`)
-- [menu/raspberry-chocolate.html](./menu/raspberry-chocolate.html) (Source route: `/menu/raspberry-chocolate`)
-- [menu/tipsy-tiramisu.html](./menu/tipsy-tiramisu.html) (Source route: `/menu/tipsy-tiramisu`)
+Dilettare is a dessert-brand website built around a curated menu of tiramisu flavours. The experience presents the brand, its menu, individual dessert pages, and ways to get in touch or place an order.
 
-## 🚀 How to Run & Preview
+The visual design was created in Framer and exported into a local static website using [Uncage](https://github.com/Nightteye/uncage). The exported files are maintained as HTML, CSS, and JavaScript rather than as a running Framer project.
 
-### Option 1: Direct File Opening
-You can open `index.html` directly in any browser (or via VS Code "Live Server" extension).
+## Website sections
 
-### Option 2: Local Static Server
+- **Home** — introduces the Dilettare brand.
+- **Menu** — presents the range of tiramisu flavours.
+- **Product pages** — individual pages for featured flavours and variations.
+- **About** — shares the brand story and identity.
+- **Contact** — provides a contact page.
+- **Order** — provides the order-related page/interface.
+
+## Selected menu pages
+
+The export includes individual pages for flavours such as:
+
+- Classic Tiramisu
+- Filter Kaapi Tiramisu
+- Tropical Mango Tiramisu
+- Brownie Tiramisu
+- Chocolate Almond Crunch Fudge Tiramisu
+- Mango Crème Brûlée
+- Mango Pineapple Bliss
+- Mango Sticky Rice Tiramisu
+- Matcha Mango Tiramisu
+- Rasmalai Mango Tiramisu
+- Salted Caramel Tiramisu
+- Tropical Passion Mango Tiramisu
+- Chocolate Sea Salt Twist
+- Raspberry Chocolate
+- Tipsy Tiramisu
+
+See the `menu/` directory for the complete set of exported product pages.
+
+## Design and build process
+
+1. **Design in Framer** — developed the brand direction, page layouts, and visual presentation.
+2. **Export with Uncage** — exported the Framer website and its local assets.
+3. **Local website** — organised the exported pages and assets into a static site that can be previewed locally or hosted as static files.
+
+The included `export-report.json` records the export output: 20 pages and 397 mapped assets, with no missing page files, missing assets, or broken local references reported at the time of export.
+
+## Tech stack and tools
+
+- Framer — visual design and initial website build
+- HTML, CSS, JavaScript — exported website
+- Uncage — Framer export workflow
+- Node.js and `serve` — local preview server
+
+## Run locally
+
+### Requirements
+
+- Node.js
+- npm
+
+### Setup
+
 ```bash
+git clone https://github.com/ShreyaParulekar/dilettare-website.git
+cd dilettare-website
+npm install
 npm run preview
-# or
+```
+
+Then open the local URL printed by the server in your browser.
+
+You can also use:
+
+```bash
 npx serve .
 ```
 
-## 🌐 Deployment
-This folder is 100% static and ready to drag-and-drop to:
-- **Netlify** / **Vercel**
-- **GitHub Pages**
-- **Nginx / Apache** or S3 / Cloudflare Pages
+## Scope and limitations
 
-## Export Quality
-Check `export-report.json` for page and asset counts, missing local references, and external resources.
+This repository contains the static website export. It should not be interpreted as a complete production e-commerce system.
+
+In particular, the presence of an order page does not by itself mean that payment processing, inventory management, order storage, or a complete checkout backend is implemented. Any such functionality would need to be integrated and tested separately.
+
+## Export report
+
+See [`export-report.json`](./export-report.json) for the recorded export summary and asset/reference checks.
