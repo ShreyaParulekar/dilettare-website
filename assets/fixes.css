@@ -1,0 +1,13 @@
+/* Hand-written fixes on top of the Framer export. */
+
+/* No Facebook or Twitter account exists to link to. */
+a[data-framer-name="Twitter"], a[data-framer-name="Facebook"] { display: none !important; }
+
+@media (max-width: 809.98px) {
+  /* Stop page text scrolling behind the logo. Colour follows the logo variant. */
+  [class*="-container"] > * > .framer-K74T6, [class*="-container"] > .framer-K74T6 { background-color: #fff0e0 !important; }
+  [class*="-container"] > * > .framer-K74T6[data-framer-name*="White"],
+  [class*="-container"] > .framer-K74T6[data-framer-name*="White"] { background-color: #4a2e17 !important; }
+  /* Product photo before the options. */
+  .framer-bjjvik > .framer-p4t34b { order: -1 !important; }
+}
