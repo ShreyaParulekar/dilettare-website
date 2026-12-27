@@ -7,10 +7,11 @@ This is a standalone static HTML, CSS, and JS export originally cloned from **ht
 ## Features
 
 - Responsive static site (desktop, tablet, mobile) exported from Framer
-- Navigation wordmark set in **Soria** (local `@font-face`, `assets/soria/`), cream on brand brown
+- Navigation wordmark set in **Soria** (local `@font-face`, `assets/soria/`), cream on brand brown (brown variant on About, Order and Contact pages)
 - Logo and favicon generated from `assets/logo.png`
 - Full SEO metadata: titles, meta descriptions, Open Graph and Twitter cards
 - Menu with 15 product pages, order form, and WhatsApp order handoff
+- Self-hosted Framer CMS data (`.framercms` chunks in `assets/js/`) — no remote CMS fetches
 - Customer reviews backed by **Supabase** (`assets/js/` bundles)
 
 ## 📁 Exported Pages
