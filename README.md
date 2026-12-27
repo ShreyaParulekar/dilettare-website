@@ -1,6 +1,17 @@
-# Static Website Clone
+# Deekshamissu
 
-This is a standalone static HTML, CSS, and JS export cloned from **https://attractive-vision-772541.framer.app/** using [Uncage](https://github.com/Nightteye/uncage).
+Official website for **Deekshamissu** — small-batch tiramisu made with care and a little Italian-inspired indulgence.
+
+This is a standalone static HTML, CSS, and JS export originally cloned from **https://attractive-vision-772541.framer.app/** using [Uncage](https://github.com/Nightteye/uncage), and rebranded from Dilettare to Deekshamissu.
+
+## Features
+
+- Responsive static site (desktop, tablet, mobile) exported from Framer
+- Navigation wordmark set in **Soria** (local `@font-face`, `assets/soria/`), cream on brand brown
+- Logo and favicon generated from `assets/logo.png`
+- Full SEO metadata: titles, meta descriptions, Open Graph and Twitter cards
+- Menu with 15 product pages, order form, and WhatsApp order handoff
+- Customer reviews backed by **Supabase** (`assets/js/` bundles)
 
 ## 📁 Exported Pages
 - [index.html](./index.html) (Source route: `/index`)
